@@ -1,0 +1,9 @@
+streamlit
+requests
+transformers
+matplotlib
+wordcloud
+plotly
+scikit-learn
+numpy
+torch
