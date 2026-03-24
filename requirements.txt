@@ -1,6 +1,6 @@
 streamlit
 requests
-transformers
+transformers<5.0.0
 matplotlib
 wordcloud
 plotly
